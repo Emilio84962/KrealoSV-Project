@@ -1,0 +1,18 @@
+ /* Estilos personalizados adicionales */
+        .dropdown:hover .dropdown-menu {
+            display: block;
+        }
+        .cart-count {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background-color: #ef4444;
+            color: white;
+            border-radius: 50%;
+            width: 20px;
+            height: 20px;
+            font-size: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
